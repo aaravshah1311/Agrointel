@@ -104,6 +104,12 @@ Use the included SQL schema file:
 mysql -u root -p < database_schema.sql
 ```
 
+In windows (powershell) ,
+```powershell
+cmd /c "mysql -u root -p < database_schema.sql"
+```
+Note : Before running the above command make sure mysql is added to the path.
+
 This creates:
 - `agrointel_db` database
 - `users` table
