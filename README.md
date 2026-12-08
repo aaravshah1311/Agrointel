@@ -216,7 +216,7 @@ Released under the [MIT License](LICENSE).
 **Aarav Shah**
 
 - GitHub: https://github.com/aaravshah1311/
-- Email: shahaaravpargs@gmail.com
+- Email: ap.aaravshah1311@gmail.com
 
 ---
 
