@@ -7,11 +7,13 @@
   <img src="https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Express.js-Web_Framework-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
   <img src="https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/OpenWeather-API-eb6e4b?style=for-the-badge&logo=openweathermap&logoColor=white" alt="OpenWeather" />
+  <img src="https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge" alt="MIT License" />
   <img src="https://img.shields.io/badge/Status-Active-0ea5e9?style=for-the-badge" alt="Status" />
 </p>
   <p align="center">
-    <a href="https://aaravshah1311.is-great.net">
-    <img src="https://img.shields.io/badge/Made%20By-Aarav%20Shah-4fd1d6?style=for-the-badge" alt="Status" />
+    <a href="https://github.com/aaravshah1311">
+    <img src="https://img.shields.io/badge/Made%20By-Aarav%20Shah-4fd1d6?style=for-the-badge" alt="Made by Aarav Shah" />
     </a>
   </p>
 
@@ -36,8 +38,21 @@ The application uses **Node.js + Express + EJS** on the server side and **MySQL*
 - 👤 User profile with land area and location
 - 🌦️ Weather-aware dashboard using OpenWeather API
 - 🌱 Crop recommendation and selection workflow
+- 🧠 Nearest-neighbour crop matching over a bundled `Crop_recommendation.csv` dataset
 - 📅 Crop timeline and harvest-date estimation
 - 🧪 Land check page with simulated soil + weather signals
+
+---
+
+## 🧠 How Crop Recommendation Works
+
+1. Your profile city and land details are read on the dashboard.
+2. Live weather (temperature, humidity, rainfall) is fetched from OpenWeather.
+3. Soil values (N, P, K, pH) come from simulated per-city soil data in `ml_models/ml_service.js`.
+4. The service compares those seven values against every row of `Crop_recommendation.csv`
+   using Euclidean distance and returns the **top 12 unique crop matches**.
+5. Selecting a crop stores a sowing date, computes a harvest date from the crop duration
+   table, and renders a timeline on the dashboard.
 
 ---
 
@@ -183,12 +198,25 @@ http://127.0.0.1:3000
 
 ---
 
+## 🤝 Contributing
+
+Contributions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) for setup notes,
+coding style, and the pull-request process.
+
+---
+
+## 📄 License
+
+Released under the [MIT License](LICENSE).
+
+---
+
 ## 👤 Author
 
 **Aarav Shah**
 
 - GitHub: https://github.com/aaravshah1311/
-- Portfolio: https://aaravshah1311.is-great.net
+- Email: shahaaravpargs@gmail.com
 
 ---
 

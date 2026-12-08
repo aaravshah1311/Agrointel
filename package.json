@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "AI-based Crop Yield Management System",
   "main": "server.js",
+  "license": "MIT",
   "scripts": {
     "start": "node server.js"
   },
